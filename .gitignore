@@ -1,0 +1,24 @@
+# --- Android / Kotlin ---
+*.iml
+.gradle/
+/build/
+/app/build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+key.properties
+google-services.json
+.claude/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~$*
+.idea/
+.vscode/
